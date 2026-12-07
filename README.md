@@ -85,7 +85,8 @@ The full results are in `benchmark_comparison.csv`. Reconstruction MSE and SSIM 
 
 ### Variational autoencoder reconstructions
 
-<!-- Insert the VAE reconstruction grid here. -->
+<img width="2400" height="600" alt="image" src="https://github.com/user-attachments/assets/8e11173e-0bff-4623-bb78-f4430bc51b56" />
+
 
 ### Latent-conditioned diffusion reconstructions
 
