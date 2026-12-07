@@ -81,11 +81,13 @@ The full results are in `benchmark_comparison.csv`. Reconstruction MSE and SSIM 
 
 ### Autoencoder reconstructions
 
-<!-- Insert the AE reconstruction grid here. -->
+<img width="2400" height="600" alt="image" src="https://github.com/user-attachments/assets/5b5d3461-4f6a-42ce-b714-94002bd5b05b" />
+
 
 ### Variational autoencoder reconstructions
 
-<img width="2400" height="600" alt="image" src="https://github.com/user-attachments/assets/8e11173e-0bff-4623-bb78-f4430bc51b56" />
+<img width="2400" height="600" alt="image" src="https://github.com/user-attachments/assets/659b687d-6ec1-47a6-abd7-41ac98f1a687" />
+
 
 
 ### Latent-conditioned diffusion reconstructions
@@ -94,8 +96,7 @@ The full results are in `benchmark_comparison.csv`. Reconstruction MSE and SSIM 
 
 ### Standalone unconditional diffusion samples
 
-<!-- Insert the diffusion samples generated from Gaussian noise here. -->
-
+<img width="2400" height="600" alt="image" src="https://github.com/user-attachments/assets/8e11173e-0bff-4623-bb78-f4430bc51b56" />
 ## Running the pipeline
 
 Use an environment with PyTorch, NumPy, pandas, Matplotlib, scikit-learn, pydicom, and pylidc. Install scikit-image for SSIM. The standalone diffusion trainer also uses Pillow and specifies PyTorch 2.6 or later.
